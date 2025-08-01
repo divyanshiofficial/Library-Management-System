@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <style>
+        /* Light Theme Styles for Index Page */
+        body {
+            font-family: 'Arial', sans-serif; /* Clean and simple font */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f8ff;
+            color: #333; /* Dark text color for contrast */
+            text-align: center;
+            background-size: 200% 200%;
+            animation: gradientBG 10s ease infinite; /* Subtle background animation */
+        }
+
+        /* Keyframes for background gradient animation */
+        @keyframes gradientBG {
+            0% { background-position: 0% 0%; }
+            50% { background-position: 100% 100%; }
+            100% { background-position: 0% 0%; }
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95); /* Slightly more opaque background */
+            padding: 40px 60px; /* Ample padding */
+            border-radius: 20px; /* More rounded corners for a modern look */
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2); /* Enhanced shadow */
+            max-width: 700px; /* Wider container */
+            width: 100%;
+            box-sizing: border-box; /* Include padding in width calculation */
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease; /* Transition effects */
+        }
+
+        .container:hover {
+            transform: scale(1.02); /* Slightly enlarge on hover */
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2), 0 6px 8px rgba(0, 0, 0, 0.1); /* Enhanced shadow on hover */
+        }
+        h1 {
+            font-size: 2.5em; /* Adjusted heading size for better balance */
+            margin: 0 0 20px; /* Margin below heading */
+            color: #1f1f1f; /* Darker color for heading */
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2); /* Subtle text shadow */
+        }
+
+        p {
+            font-size: 1.1em; /* Slightly smaller text size for paragraphs */
+            margin: 0 0 20px; /* Margin below paragraph */
+            color: #666; /* Softer text color */
+        }
+
+        a {
+            color: #007bff; /* Bright color for links */
+            text-decoration: none; /* Remove underline */
+            font-weight: bold; /* Bold text */
+            transition: color 0.3s, text-shadow 0.3s; /* Smooth transitions */
+        }
+
+        a:hover {
+            text-decoration: underline; /* Underline on hover */
+            color: #0056b3; /* Darker color on hover */
+            text-shadow: 0 0 6px rgba(0, 0, 0, 0.1); /* Light shadow effect on hover */
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px; /* Adjusted padding for a more balanced button */
+            background: #007bff; /* Primary button color */
+            color: #fff; /* Light text color */
+            border-radius: 10px; /* Rounded corners */
+            text-transform: uppercase; /* Uppercase text */
+            font-weight: bold; /* Bold text */
+            transition: background 0.3s, color 0.3s, transform 0.3s; /* Smooth transitions */
+            text-decoration: none; /* Remove underline */
+            cursor: pointer; /* Pointer cursor on hover */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+        }
+
+        .btn:hover {
+            background: #0056b3; /* Darker button color on hover */
+            color: #fff; /* Ensure text is readable */
+            transform: scale(1.05); /* Slightly enlarge on hover */
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Enhanced shadow on hover */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to <br>Library Management System</h1>
+        <p>Explore various features and resources available in the library management system. Start by navigating through the options below.</p>
+        <a href="Login_Page.jsp" class="btn">Proceed to Login</a>
+    </div>
+</body>
+</html>
